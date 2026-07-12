@@ -1,0 +1,28 @@
+.contenedor{
+    width: 500px; /*define el ancho del contenedor*/
+    height: 300px; /*define la altura del contenedor*/
+    background-color: lightslategray; /*define el color de fondo*/
+    border: 2px solid black; /*define el grosor, el estilo y el color del borde*/
+.caja1{
+    position: relative; /*desplaza el elemento desde su posicion original*/
+    left: 100px; /*desplaza el elemento a al izquierda*/
+    top: 50px; /*posiciona al elemento arriba del contenedor*/
+    width: 150px; /*define el ancho de la caja*/
+    height: 100px; /*define la altura de la caja*/
+    background-color: lightsalmon; /*establece el color de fondo*/
+    border: 2px solid black; /*define el grosor, estilo y color de borde*/
+    text-align: center; /* alinea el texto en el centro*/
+    line-height: 100px; /* centra el texto verticalmente*/
+    margin: 10px; /*define espacio entre los elementos*/
+}
+.caja2{
+    position: relative; /*desplaza el elemento desde su posicion original*/
+    left: 250px; /*desplaza el elemento a al izquierda*/
+    top: 30px; /*posiciona al elemento arriba del contenedor*/
+    width: 250px; /*define el ancho de la caja*/
+    height: 100px; /*define la altura de la caja*/
+    background-color: lightgreen; /*establece el color de fondo*/
+    border: 2px solid black; /*define el grosor, estilo y color de borde*/
+    text-align: center; /* alinea el texto en el centro*/
+    line-height: 100px; /* centra el texto verticalmente*/
+}
